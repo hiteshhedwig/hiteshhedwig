@@ -1,7 +1,6 @@
 ### 👋
 
-Always in process to improve.
-
+Robotics engineer focused on real-world reliability : perception, hardware integration, and safety verification.
 <!--
 **hiteshhedwig/hiteshhedwig** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
